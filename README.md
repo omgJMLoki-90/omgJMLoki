@@ -1,0 +1,2 @@
+# omgJMLoki
+qualtiy awarness, affordable 
